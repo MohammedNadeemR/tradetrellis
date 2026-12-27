@@ -1,0 +1,227 @@
+.support-page {
+  color: #424242;
+}
+
+.support-hero {
+  color: #fff;
+  background: linear-gradient(120deg, #0f766e, #0b5e57);
+}
+
+.support-hero-eyebrow,
+.support-eyebrow {
+  color: #a9c9f0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.support-eyebrow {
+  color: #0f766e;
+}
+
+.support-hero-copy {
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 1.1rem;
+  max-width: 38rem;
+}
+
+.support-search {
+  min-height: 3.5rem;
+  gap: 0.85rem;
+  padding: 0.55rem 0.75rem 0.55rem 1rem;
+  color: #68717b;
+  background: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 0.4rem;
+  box-shadow: 0 0.4rem 1.2rem rgba(12, 41, 72, 0.14);
+}
+
+.support-search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  color: #424242;
+  background: transparent;
+}
+
+.support-search input:focus-visible {
+  outline: 2px solid rgba(15, 118, 110, 0.2);
+  outline-offset: 3px;
+}
+
+.support-search-shortcut {
+  padding: 0.25rem 0.6rem;
+  color: #0f766e;
+  border: 1px solid #d5e4f5;
+  border-radius: 0.25rem;
+  font-size: 0.8rem;
+}
+
+.support-search-hint {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.85rem;
+}
+
+.support-hero-card {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1.5rem;
+  color: #fff;
+  background: rgba(14, 54, 99, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.5rem;
+}
+
+.support-hero-card p {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.support-hero-card .btn {
+  color: #2867b2;
+  font-weight: 600;
+}
+
+.support-hero-icon {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex: 0 0 2.75rem;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 50%;
+}
+
+.support-category-card {
+  display: flex;
+  width: 100%;
+  min-height: 7.25rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 0.8rem;
+  padding: 1rem;
+  color: #424242;
+  text-align: left;
+  background: #fff;
+  border: 1px solid #e6e9ed;
+  border-radius: 0.4rem;
+  transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+
+.support-category-card i {
+  color: #0f766e;
+  font-size: 1.2rem;
+}
+
+.support-category-card:hover,
+.support-category-card:focus-visible,
+.support-category-card.is-selected {
+  border-color: #0f766e;
+  box-shadow: 0 0.25rem 0.9rem rgba(56, 126, 209, 0.12);
+}
+
+.support-category-card:hover {
+  transform: translateY(-2px);
+}
+
+.support-category-card:focus-visible,
+.support-clear-filter:focus-visible,
+.support-topic summary:focus-visible {
+  outline: 2px solid rgba(15, 118, 110, 0.2);
+  outline-offset: 3px;
+}
+
+.support-category-card.is-selected {
+  background: #f5f9fe;
+}
+
+.support-clear-filter {
+  padding: 0;
+  text-decoration: none;
+}
+
+.support-topic {
+  height: 100%;
+  padding: 1rem 1.15rem;
+  background: #fff;
+  border: 1px solid #e6e9ed;
+  border-radius: 0.4rem;
+}
+
+.support-topic summary {
+  color: #0f766e;
+  cursor: pointer;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.support-topic p {
+  color: #68717b;
+  line-height: 1.6;
+}
+
+.support-faq-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.support-empty-state {
+  background: #f7f9fb;
+}
+
+.support-ticket {
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  background: #f7f9fb;
+  border: 1px solid #e6e9ed;
+  border-radius: 0.5rem;
+}
+
+.support-security-note {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  margin-top: 1.5rem;
+  padding: 1rem;
+  color: #5f6872;
+  background: #fff;
+  border: 1px solid #e6e9ed;
+  border-radius: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.support-security-note i {
+  margin-top: 0.15rem;
+  color: #0f766e;
+}
+
+.support-form,
+.support-form-notice {
+  padding: clamp(1rem, 3vw, 1.5rem);
+  background: #fff;
+  border: 1px solid #e6e9ed;
+  border-radius: 0.4rem;
+}
+
+.support-form .form-control:focus,
+.support-form .form-select:focus {
+  border-color: #80b2e8;
+  box-shadow: 0 0 0 0.2rem rgba(56, 126, 209, 0.15);
+}
+
+.support-form-notice {
+  border-left: 4px solid #0f766e;
+}
+
+@media (max-width: 575.98px) {
+  .support-hero-card {
+    padding: 1.1rem;
+  }
+
+  .support-category-card {
+    min-height: 6.5rem;
+    padding: 0.85rem;
+    font-size: 0.9rem;
+  }
+}
