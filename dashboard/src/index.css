@@ -1076,3 +1076,42 @@ hr {
 
 
 
+/* --- Fix: topbar menu was covered by dashboard container ---
+   The wordmark image overflowed the fixed 10vh topbar, pushing the
+   menu links below it where .dashboard-container painted over them,
+   so Orders/Holdings/Positions/Funds could not be clicked. */
+.topbar-container{position:relative;z-index:20;height:auto;min-height:64px;flex-wrap:wrap;}
+.menu-container{height:auto;}
+.menu{align-items:center;}
+.menu img{height:36px;width:auto;}
+.dashboard-wordmark{width:auto;max-height:44px;}
+.menu ul li a{display:inline-flex;align-items:center;min-height:44px;}
+
+/* --- Responsive: phones / small tablets --- */
+@media (max-width:768px){
+  html,body{overflow-x:hidden;}
+  .topbar-container{flex-direction:column;align-items:stretch;}
+  .indices-container{flex-basis:auto;justify-content:space-around;padding:6px 0;}
+  .menu-container{flex-basis:auto;}
+  .menu{flex-wrap:wrap;}
+  .menu ul{order:2;width:100%;overflow-x:auto;justify-content:flex-start;padding:0 8px;}
+  .menu ul li{margin-right:18px;flex:0 0 auto;}
+  .menu ul li a{padding:10px 4px;font-size:15px;}
+  .profile{order:1;margin-left:auto;}
+  .username{display:none;}
+  .dashboard-container{flex-direction:column;height:auto;}
+  .watchlist-container{flex-basis:auto;width:100%;max-height:38vh;}
+  .content{flex-basis:auto;width:100%;padding:16px 12px 40px;box-sizing:border-box;}
+  .order-table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  .order-table th,.order-table td{white-space:nowrap;padding:10px 12px;}
+  .summary{display:block;}
+  .section{width:100%;margin-bottom:24px;}
+  .data{display:flex;flex-wrap:wrap;gap:16px;}
+  .funds{flex-direction:column;align-items:stretch;gap:20px;}
+  .funds .col{flex-basis:auto;width:100%;}
+  .funds button{min-height:44px;}
+  .container{width:calc(100vw - 24px);max-width:420px;max-height:92vh;overflow-y:auto;box-sizing:border-box;}
+  .container input{font-size:16px;min-height:44px;}
+  .container button{min-height:44px;}
+  .buttons{flex-wrap:wrap;gap:8px;}
+}
