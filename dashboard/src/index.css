@@ -1138,3 +1138,4 @@ a.menu{display:inline-flex;align-items:center;min-height:44px;}
 .indices-container{flex:0 0 32%;}
 .menu-container{flex:1 1 auto;min-width:0;}
 @media (max-width:768px){.indices-container,.menu-container{flex-basis:auto;width:100%;}}
+.topbar-container{flex-wrap:nowrap;}@media (max-width:900px){.topbar-container{flex-wrap:wrap;}}
