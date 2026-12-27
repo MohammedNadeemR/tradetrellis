@@ -1115,3 +1115,21 @@ hr {
   .container button{min-height:44px;}
   .buttons{flex-wrap:wrap;gap:8px;}
 }
+/* Correct selectors for actual class names */
+a.menu{display:inline-flex;align-items:center;min-height:44px;}
+@media (max-width:768px){
+  .menus{width:100%;overflow-x:auto;}
+  .menus ul{justify-content:flex-start;flex-wrap:nowrap;}
+  .menus li{flex:0 0 auto;}
+  .watchlist-number{width:100%;box-sizing:border-box;}
+  .order-table{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  .order-table table{min-width:560px;}
+  .funds-grid{grid-template-columns:1fr;}
+  .funds-header{flex-direction:column;align-items:stretch;}
+  .funds-actions{flex-wrap:wrap;}
+  .funds-actions button{min-height:44px;flex:1 1 140px;}
+  .buy-order-dialog{width:calc(100vw - 24px);max-width:420px;max-height:92vh;overflow-y:auto;box-sizing:border-box;}
+  .buy-order-dialog input{font-size:16px;min-height:44px;}
+  .buy-order-dialog button{min-height:44px;}
+  .data{width:100%;}
+}
