@@ -8,7 +8,7 @@ const Orders = ({ refreshKey }) => {
 
   useEffect(() => {
     axios
-      .get("http://localhost:3002/allOrders", { withCredentials: true })
+      .get(`${process.env.REACT_APP_API_URL || "http://localhost:3002"}/allOrders`, { withCredentials: true })
       .then((response) => {
         setOrders(response.data);
       })
