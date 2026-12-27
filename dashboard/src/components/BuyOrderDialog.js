@@ -16,7 +16,7 @@ const BuyOrderDialog = ({ stock, onClose, onOrderPlaced }) => {
 
     try {
       await axios.post(
-        "http://localhost:3002/newOrder",
+        `${process.env.REACT_APP_API_URL || "http://localhost:3002"}/newOrder`,
         {
           name: stock.name,
           qty: Number(quantity),
