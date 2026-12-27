@@ -231,3 +231,21 @@ code {
   }
 }
 
+/* --- Responsive: phones / small tablets --- */
+img{max-width:100%;height:auto;}
+@media (max-width:768px){
+  html,body{overflow-x:hidden;}
+  .navbar .container,.navbar .container-fluid{padding-left:16px;padding-right:16px;}
+  .navbar-brand img{max-height:40px;width:auto;}
+  .navbar-toggler{min-width:48px;min-height:48px;}
+  .navbar-nav .nav-link{padding-top:12px;padding-bottom:12px;font-size:16px;}
+  .container,.container-fluid{padding-left:16px;padding-right:16px;}
+  h1{font-size:2rem;line-height:1.2;}
+  h2{font-size:1.6rem;line-height:1.25;}
+  .btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;}
+  .auth-card,.card{width:100%;max-width:100%;box-sizing:border-box;}
+  form input,form select,form textarea{font-size:16px;min-height:48px;}
+  form button{min-height:48px;width:100%;}
+  table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  table th,table td{white-space:nowrap;}
+}
