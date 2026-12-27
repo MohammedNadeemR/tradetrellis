@@ -9,7 +9,7 @@ const Holdings = ({ refreshKey }) => {
   const [holdings, setHoldings] = useState([]);
 
   useEffect(() => {
-    axios.get("http://localhost:3002/allHoldings", { withCredentials: true })
+    axios.get(`${process.env.REACT_APP_API_URL || "http://localhost:3002"}/allHoldings`, { withCredentials: true })
       .then((response) => {
         setHoldings(response.data);
       })
