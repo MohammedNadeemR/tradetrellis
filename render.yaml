@@ -1,0 +1,50 @@
+services:
+  - type: web
+    name: tradetrellis-api
+    runtime: node
+    plan: free
+    region: singapore
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: FRONTEND_ORIGINS
+        value: https://tradetrellis.onrender.com,https://tradetrellis-dashboard.onrender.com
+  - type: web
+    name: tradetrellis
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./build
+    envVars:
+      - key: CI
+        value: "false"
+      - key: REACT_APP_API_URL
+        value: https://tradetrellis-api.onrender.com
+      - key: REACT_APP_DASHBOARD_URL
+        value: https://tradetrellis-dashboard.onrender.com
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+  - type: web
+    name: tradetrellis-dashboard
+    runtime: static
+    rootDir: dashboard
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./build
+    envVars:
+      - key: CI
+        value: "false"
+      - key: REACT_APP_API_URL
+        value: https://tradetrellis-api.onrender.com
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
