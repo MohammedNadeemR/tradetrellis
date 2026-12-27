@@ -1133,3 +1133,8 @@ a.menu{display:inline-flex;align-items:center;min-height:44px;}
   .buy-order-dialog button{min-height:44px;}
   .data{width:100%;}
 }
+/* Keep desktop topbar on one row */
+.indices-container,.menu-container{box-sizing:border-box;}
+.indices-container{flex:0 0 32%;}
+.menu-container{flex:1 1 auto;min-width:0;}
+@media (max-width:768px){.indices-container,.menu-container{flex-basis:auto;width:100%;}}
